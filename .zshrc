@@ -24,5 +24,9 @@ source $ZSH_HOME/keybind.zsh
 #   https://github.com/nvm-sh/nvm#readme
 # source $ZSH_HOME/nvm-integration.zsh
 
+# Required keychain
+#   https://blog.lycolia.info/0146
+# keychain -q --nogui --agents ssh,gpg $HOME/.ssh/<SSH秘密鍵のパス> <GPG鍵のkeyid>
+
 ## paths
 export PATH="$PATH:$HOME/bin"
